@@ -1,0 +1,65 @@
+section,course,name,teacher,day,period,duration,room,slot
+BSCS-1A,OS,Operating Systems,T06,0,2,1,R102,2
+BSCS-1A,OS,Operating Systems,T06,1,3,1,R102,9
+BSCS-1A,OS,Operating Systems,T06,2,2,1,R101,14
+BSCS-1A,AI-L,AI Lab,T04,4,0,3,R104,24
+BSCS-1B,ML,Machine Learning,T07,0,3,1,R102,3
+BSCS-1B,ML,Machine Learning,T07,2,4,1,R102,16
+BSCS-1B,OS-L,OS Lab,T08,3,3,3,R105,21
+BSCS-1B,ML,Machine Learning,T07,4,2,1,R102,26
+BSCS-1C,HCI,Human Computer Interaction,T09,0,4,1,R102,4
+BSCS-1C,AI-L,AI Lab,T04,1,3,3,R201,9
+BSCS-1C,HCI,Human Computer Interaction,T09,2,2,1,R102,14
+BSCS-1C,HCI,Human Computer Interaction,T09,3,4,1,R102,22
+BSCS-1D,IS,Information Security,T10,2,1,1,R103,13
+BSCS-1D,OS-L,OS Lab,T08,2,3,3,R201,15
+BSCS-1D,IS,Information Security,T10,3,1,1,R101,19
+BSCS-1D,IS,Information Security,T10,4,4,1,R102,28
+BSCS-3A,AI,Artificial Intelligence,T01,0,3,1,R101,3
+BSCS-3A,AI,Artificial Intelligence,T01,1,2,1,R101,8
+BSCS-3A,AI,Artificial Intelligence,T01,3,2,1,R101,20
+BSCS-3A,AI-L,AI Lab,T04,3,3,3,R104,21
+BSCS-3B,OS-L,OS Lab,T08,0,3,3,R104,3
+BSCS-3B,CN,Computer Networks,T02,1,4,1,R101,10
+BSCS-3B,CN,Computer Networks,T02,3,1,1,R103,19
+BSCS-3B,CN,Computer Networks,T02,3,4,1,R101,22
+BSCS-3C,AI-L,AI Lab,T04,0,3,3,R201,3
+BSCS-3C,DB,Database Systems,T03,1,4,1,R102,10
+BSCS-3C,DB,Database Systems,T03,2,3,1,R102,15
+BSCS-3C,DB,Database Systems,T03,4,4,1,R101,28
+BSCS-3D,SE,Software Engineering,T05,1,2,1,R102,8
+BSCS-3D,OS-L,OS Lab,T08,2,0,3,R201,12
+BSCS-3D,SE,Software Engineering,T05,3,2,1,R102,20
+BSCS-3D,SE,Software Engineering,T05,4,2,1,R101,26
+BSCS-5A,AI,Artificial Intelligence,T01,0,4,1,R103,4
+BSCS-5A,AI,Artificial Intelligence,T01,1,4,1,R103,10
+BSCS-5A,AI-L,AI Lab,T04,2,1,3,R104,13
+BSCS-5A,AI,Artificial Intelligence,T01,3,3,1,R103,21
+BSCS-5B,OS-L,OS Lab,T08,0,0,3,R104,0
+BSCS-5B,CN,Computer Networks,T02,2,3,1,R103,15
+BSCS-5B,CN,Computer Networks,T02,2,4,1,R103,16
+BSCS-5B,CN,Computer Networks,T02,4,2,1,R103,26
+BSCS-5C,AI-L,AI Lab,T04,0,0,3,R105,0
+BSCS-5C,DB,Database Systems,T03,0,4,1,R101,4
+BSCS-5C,DB,Database Systems,T03,1,2,1,R103,8
+BSCS-5C,DB,Database Systems,T03,3,2,1,R103,20
+BSCS-5D,SE,Software Engineering,T05,0,2,1,R103,2
+BSCS-5D,OS-L,OS Lab,T08,1,2,3,R104,8
+BSCS-5D,SE,Software Engineering,T05,2,3,1,R101,15
+BSCS-5D,SE,Software Engineering,T05,3,4,1,R103,22
+BSCS-7A,OS,Operating Systems,T06,0,1,1,R103,1
+BSCS-7A,AI-L,AI Lab,T04,1,0,3,R201,6
+BSCS-7A,OS,Operating Systems,T06,2,4,1,R101,16
+BSCS-7A,OS,Operating Systems,T06,4,1,1,R103,25
+BSCS-7B,ML,Machine Learning,T07,0,2,1,R101,2
+BSCS-7B,ML,Machine Learning,T07,2,2,1,R103,14
+BSCS-7B,OS-L,OS Lab,T08,4,0,3,R201,24
+BSCS-7B,ML,Machine Learning,T07,4,4,1,R103,28
+BSCS-7C,HCI,Human Computer Interaction,T09,0,3,1,R103,3
+BSCS-7C,HCI,Human Computer Interaction,T09,1,3,1,R103,9
+BSCS-7C,AI-L,AI Lab,T04,3,0,3,R201,18
+BSCS-7C,HCI,Human Computer Interaction,T09,3,3,1,R101,21
+BSCS-7D,IS,Information Security,T10,0,1,1,R101,1
+BSCS-7D,IS,Information Security,T10,1,3,1,R101,9
+BSCS-7D,OS-L,OS Lab,T08,3,0,3,R104,18
+BSCS-7D,IS,Information Security,T10,3,3,1,R102,21

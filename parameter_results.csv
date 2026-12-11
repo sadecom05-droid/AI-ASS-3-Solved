@@ -1,0 +1,7 @@
+algorithm,parameter,value,hard,soft,cost,runtime_s
+GA,mutation,0.05,0,40,40,2.9241
+GA,mutation,0.12,0,40,40,2.6066
+GA,mutation,0.25,0,40,40,2.7792
+SA,cooling,0.99,0,58,58,1.0327
+SA,cooling,0.997,0,58,58,1.0044
+SA,cooling,0.999,0,58,58,0.8942

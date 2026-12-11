@@ -1,0 +1,624 @@
+{
+  "name": "Synthetic BSCS timetable instance",
+  "days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri"
+  ],
+  "periods": [
+    "08:30",
+    "09:30",
+    "10:30",
+    "11:30",
+    "12:30",
+    "13:30"
+  ],
+  "friday_blocked_periods": [
+    3
+  ],
+  "courses": [
+    {
+      "id": "AI",
+      "name": "Artificial Intelligence",
+      "kind": "lecture",
+      "credits": 3,
+      "sections": [
+        "BSCS-5A",
+        "BSCS-3A"
+      ],
+      "teacher": "T01"
+    },
+    {
+      "id": "CN",
+      "name": "Computer Networks",
+      "kind": "lecture",
+      "credits": 3,
+      "sections": [
+        "BSCS-5B",
+        "BSCS-3B"
+      ],
+      "teacher": "T02"
+    },
+    {
+      "id": "DB",
+      "name": "Database Systems",
+      "kind": "lecture",
+      "credits": 3,
+      "sections": [
+        "BSCS-5C",
+        "BSCS-3C"
+      ],
+      "teacher": "T03"
+    },
+    {
+      "id": "AI-L",
+      "name": "AI Lab",
+      "kind": "lab",
+      "credits": 3,
+      "sections": [
+        "BSCS-5A",
+        "BSCS-5C",
+        "BSCS-7A",
+        "BSCS-7C",
+        "BSCS-3A",
+        "BSCS-3C",
+        "BSCS-1A",
+        "BSCS-1C"
+      ],
+      "teacher": "T04"
+    },
+    {
+      "id": "SE",
+      "name": "Software Engineering",
+      "kind": "lecture",
+      "credits": 3,
+      "sections": [
+        "BSCS-5D",
+        "BSCS-3D"
+      ],
+      "teacher": "T05"
+    },
+    {
+      "id": "OS",
+      "name": "Operating Systems",
+      "kind": "lecture",
+      "credits": 3,
+      "sections": [
+        "BSCS-7A",
+        "BSCS-1A"
+      ],
+      "teacher": "T06"
+    },
+    {
+      "id": "ML",
+      "name": "Machine Learning",
+      "kind": "lecture",
+      "credits": 3,
+      "sections": [
+        "BSCS-7B",
+        "BSCS-1B"
+      ],
+      "teacher": "T07"
+    },
+    {
+      "id": "OS-L",
+      "name": "OS Lab",
+      "kind": "lab",
+      "credits": 3,
+      "sections": [
+        "BSCS-5B",
+        "BSCS-5D",
+        "BSCS-7B",
+        "BSCS-7D",
+        "BSCS-3B",
+        "BSCS-3D",
+        "BSCS-1B",
+        "BSCS-1D"
+      ],
+      "teacher": "T08"
+    },
+    {
+      "id": "HCI",
+      "name": "Human Computer Interaction",
+      "kind": "lecture",
+      "credits": 3,
+      "sections": [
+        "BSCS-7C",
+        "BSCS-1C"
+      ],
+      "teacher": "T09"
+    },
+    {
+      "id": "IS",
+      "name": "Information Security",
+      "kind": "lecture",
+      "credits": 3,
+      "sections": [
+        "BSCS-7D",
+        "BSCS-1D"
+      ],
+      "teacher": "T10"
+    }
+  ],
+  "sections": [
+    {
+      "id": "BSCS-5A",
+      "size": 50
+    },
+    {
+      "id": "BSCS-5B",
+      "size": 50
+    },
+    {
+      "id": "BSCS-5C",
+      "size": 50
+    },
+    {
+      "id": "BSCS-5D",
+      "size": 50
+    },
+    {
+      "id": "BSCS-7A",
+      "size": 25
+    },
+    {
+      "id": "BSCS-7B",
+      "size": 25
+    },
+    {
+      "id": "BSCS-7C",
+      "size": 25
+    },
+    {
+      "id": "BSCS-7D",
+      "size": 25
+    },
+    {
+      "id": "BSCS-3A",
+      "size": 50
+    },
+    {
+      "id": "BSCS-3B",
+      "size": 50
+    },
+    {
+      "id": "BSCS-3C",
+      "size": 25
+    },
+    {
+      "id": "BSCS-3D",
+      "size": 25
+    },
+    {
+      "id": "BSCS-1A",
+      "size": 50
+    },
+    {
+      "id": "BSCS-1B",
+      "size": 50
+    },
+    {
+      "id": "BSCS-1C",
+      "size": 25
+    },
+    {
+      "id": "BSCS-1D",
+      "size": 25
+    }
+  ],
+  "teachers": [
+    {
+      "id": "T01",
+      "name": "Teacher 1",
+      "unavailable": [
+        0,
+        1
+      ],
+      "avoid": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "T02",
+      "name": "Teacher 2",
+      "unavailable": [
+        28
+      ],
+      "avoid": [
+        0
+      ]
+    },
+    {
+      "id": "T03",
+      "name": "Teacher 3",
+      "unavailable": [],
+      "avoid": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "T04",
+      "name": "Teacher 4",
+      "unavailable": [],
+      "avoid": [
+        0
+      ]
+    },
+    {
+      "id": "T05",
+      "name": "Teacher 5",
+      "unavailable": [],
+      "avoid": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "T06",
+      "name": "Teacher 6",
+      "unavailable": [
+        15
+      ],
+      "avoid": [
+        0
+      ]
+    },
+    {
+      "id": "T07",
+      "name": "Teacher 7",
+      "unavailable": [],
+      "avoid": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "T08",
+      "name": "Teacher 8",
+      "unavailable": [],
+      "avoid": [
+        0
+      ]
+    },
+    {
+      "id": "T09",
+      "name": "Teacher 9",
+      "unavailable": [],
+      "avoid": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "T10",
+      "name": "Teacher 10",
+      "unavailable": [
+        8
+      ],
+      "avoid": [
+        0
+      ]
+    },
+    {
+      "id": "T11",
+      "name": "Part-time Teacher 11",
+      "unavailable": [
+        11
+      ],
+      "avoid": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "T12",
+      "name": "Part-time Teacher 12",
+      "unavailable": [
+        12
+      ],
+      "avoid": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "T13",
+      "name": "Part-time Teacher 13",
+      "unavailable": [
+        13
+      ],
+      "avoid": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "T14",
+      "name": "Part-time Teacher 14",
+      "unavailable": [
+        14
+      ],
+      "avoid": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "T15",
+      "name": "Part-time Teacher 15",
+      "unavailable": [
+        15
+      ],
+      "avoid": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "T16",
+      "name": "Part-time Teacher 16",
+      "unavailable": [
+        16
+      ],
+      "avoid": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "T17",
+      "name": "Part-time Teacher 17",
+      "unavailable": [
+        17
+      ],
+      "avoid": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "T18",
+      "name": "Part-time Teacher 18",
+      "unavailable": [
+        18
+      ],
+      "avoid": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "T19",
+      "name": "Part-time Teacher 19",
+      "unavailable": [
+        19
+      ],
+      "avoid": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "T20",
+      "name": "Part-time Teacher 20",
+      "unavailable": [
+        20
+      ],
+      "avoid": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "T21",
+      "name": "Part-time Teacher 21",
+      "unavailable": [
+        21
+      ],
+      "avoid": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "T22",
+      "name": "Part-time Teacher 22",
+      "unavailable": [
+        22
+      ],
+      "avoid": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "T23",
+      "name": "Part-time Teacher 23",
+      "unavailable": [
+        23
+      ],
+      "avoid": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "T24",
+      "name": "Part-time Teacher 24",
+      "unavailable": [
+        24
+      ],
+      "avoid": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "T25",
+      "name": "Part-time Teacher 25",
+      "unavailable": [
+        25
+      ],
+      "avoid": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "T26",
+      "name": "Part-time Teacher 26",
+      "unavailable": [
+        26
+      ],
+      "avoid": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "T27",
+      "name": "Part-time Teacher 27",
+      "unavailable": [
+        27
+      ],
+      "avoid": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "T28",
+      "name": "Part-time Teacher 28",
+      "unavailable": [
+        28
+      ],
+      "avoid": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "T29",
+      "name": "Part-time Teacher 29",
+      "unavailable": [
+        0
+      ],
+      "avoid": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "T30",
+      "name": "Part-time Teacher 30",
+      "unavailable": [
+        1
+      ],
+      "avoid": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "T31",
+      "name": "Part-time Teacher 31",
+      "unavailable": [
+        2
+      ],
+      "avoid": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "T32",
+      "name": "Part-time Teacher 32",
+      "unavailable": [
+        3
+      ],
+      "avoid": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "T33",
+      "name": "Part-time Teacher 33",
+      "unavailable": [
+        4
+      ],
+      "avoid": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "T34",
+      "name": "Part-time Teacher 34",
+      "unavailable": [
+        5
+      ],
+      "avoid": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "T35",
+      "name": "Part-time Teacher 35",
+      "unavailable": [
+        6
+      ],
+      "avoid": [
+        0,
+        1
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "id": "R101",
+      "capacity": 60,
+      "kind": "lecture"
+    },
+    {
+      "id": "R102",
+      "capacity": 60,
+      "kind": "lecture"
+    },
+    {
+      "id": "R103",
+      "capacity": 50,
+      "kind": "lecture"
+    },
+    {
+      "id": "R104",
+      "capacity": 55,
+      "kind": "lab"
+    },
+    {
+      "id": "R105",
+      "capacity": 55,
+      "kind": "lab"
+    },
+    {
+      "id": "R201",
+      "capacity": 30,
+      "kind": "lab"
+    },
+    {
+      "id": "R202",
+      "capacity": 55,
+      "kind": "lab"
+    },
+    {
+      "id": "R203",
+      "capacity": 55,
+      "kind": "lab"
+    }
+  ]
+}
